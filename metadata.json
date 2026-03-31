@@ -1,0 +1,7 @@
+{
+  "name": "Smart Wardrobe Assistant",
+  "description": "An intelligent system that manages your digital wardrobe and suggests the perfect outfit for any occasion using AI, considering event type, weather, and time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
